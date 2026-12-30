@@ -1,6 +1,8 @@
 ![image](https://user-images.githubusercontent.com/47408756/158931666-c729f45d-4551-47bb-adb9-bef2556069f7.png)
 # Wordle Clone
 
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
+
 A web application that creates word clouds based on the user's input text. This application is a clone of the popular word cloud generator, Wordle, built using JavaScript.
 
 ## Features
